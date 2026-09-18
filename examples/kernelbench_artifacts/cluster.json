@@ -1,10 +1,11 @@
 {
   "host": "cluster",
-  "continue_script": "/path/to/storage/users/miumiu.zwh/tools/slurm_continue_job.sh",
-  "slurm_job": "960902",
+  "continue_script": "/path/to/storage/users/miumiu.zwh/tools/rsi_queue_control.sh",
+  "slurm_job": "958437",
   "python": "/opt/.venv/bin/python",
+  "gpu_python": "/opt/.venv/bin/python",
   "kb_root": "/path/to/storage/users/miumiu.zwh/dsh-kernelbench",
   "references": "/path/to/storage/users/miumiu.zwh/openrsi-kernelbench/KernelBench/KernelBench",
-  "gpuq_url": "http://33.180.163.180:38473",
-  "admin_token_file": "/path/to/storage/users/miumiu.zwh/dsh-kernelbench/runtime/gpuq-nodes/worker-node/admin-token"
+  "gpuq_url": "http://33.180.160.37:38472",
+  "admin_token_file": "/path/to/storage/users/miumiu.zwh/dsh-kernelbench/runtime/gpuq/admin-token"
 }
